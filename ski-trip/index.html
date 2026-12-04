@@ -8,84 +8,70 @@ sitemap: false
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Ski trip for 4 · 7–12 December 2026</title>
+<title>Val Thorens ski trip for 4 · 7–12 December 2026</title>
 <style>
-  :root {
-    --ink: #1F2233; --muted: #5B6275; --line: #DDE3EA; --bg: #F5F7FA; --card: #FFFFFF;
-    --vt: #2F7F9F; --ah: #4E8D6E; --tg: #E8704A; --warn: #E0A526; --pick: #1F2233;
-  }
+  :root { --ink:#1F2233; --muted:#5B6275; --line:#DDE3EA; --bg:#F5F7FA; --card:#FFFFFF; --vt:#2F7F9F; --vill:#4E8D6E; --warn:#E0A526; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Calibri, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
-  a { color: var(--vt); }
-  header { background: var(--ink); color: #fff; padding: 48px 20px 40px; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-  header .wrap { padding: 0; }
-  h1 { font-family: Cambria, Georgia, serif; font-size: clamp(28px, 5vw, 44px); margin: 0 0 10px; line-height: 1.15; }
-  header p { margin: 0; color: #C9D1DD; font-size: 18px; }
-  h2 { font-family: Cambria, Georgia, serif; font-size: 28px; margin: 48px 0 6px; }
-  .lead { color: var(--muted); margin: 0 0 20px; max-width: 760px; }
-  .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 3px 9px; border-radius: 99px; color: #fff; white-space: nowrap; }
-  .vt { background: var(--vt); } .ah { background: var(--ah); } .tg { background: var(--tg); }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Calibri,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  a { color:var(--vt); }
+  header { background:var(--ink); color:#fff; padding:48px 20px 44px; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  header .wrap { padding:0; }
+  h1 { font-family:Cambria,Georgia,serif; font-size:clamp(28px,5vw,44px); margin:0 0 10px; line-height:1.15; }
+  header p { margin:0; color:#C9D1DD; font-size:18px; }
+  h2 { font-family:Cambria,Georgia,serif; font-size:28px; margin:48px 0 6px; }
+  .lead { color:var(--muted); margin:0 0 20px; max-width:780px; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; padding:3px 9px; border-radius:99px; color:#fff; white-space:nowrap; background:var(--vt); }
+  .tag.vill { background:var(--vill); }
 
-  /* Recommendation */
-  .pick { margin-top: -24px; background: var(--card); border-radius: 14px; box-shadow: 0 6px 24px rgba(31,34,51,.12); padding: 24px; display: grid; grid-template-columns: 1fr auto; gap: 16px 28px; align-items: center; }
-  .pick h3 { margin: 6px 0 4px; font-family: Cambria, Georgia, serif; font-size: 24px; }
-  .pick p { margin: 0; color: var(--muted); }
-  .price { text-align: right; }
-  .price b { display: block; font-family: Cambria, Georgia, serif; font-size: 36px; line-height: 1; }
-  .price span { color: var(--muted); font-size: 14px; }
-  .btn { display: inline-block; margin-top: 12px; background: var(--ink); color: #fff; text-decoration: none; padding: 10px 16px; border-radius: 8px; font-weight: 600; }
-  .btn:hover { opacity: .9; }
+  .pick { margin-top:-24px; background:var(--card); border-radius:14px; box-shadow:0 6px 24px rgba(31,34,51,.12); padding:24px; display:grid; grid-template-columns:1fr auto; gap:16px 28px; align-items:center; }
+  .pick h3 { margin:6px 0 4px; font-family:Cambria,Georgia,serif; font-size:24px; }
+  .pick p { margin:0; color:var(--muted); }
+  .price { text-align:right; }
+  .price b { display:block; font-family:Cambria,Georgia,serif; font-size:36px; line-height:1; }
+  .price span { color:var(--muted); font-size:14px; }
+  .btn { display:inline-block; margin-top:12px; background:var(--ink); color:#fff; text-decoration:none; padding:10px 16px; border-radius:8px; font-weight:600; }
 
-  /* Snow */
-  .snow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .snowcard { background: var(--card); border-radius: 12px; padding: 18px; border-top: 5px solid var(--line); }
-  .snowcard.vt { border-color: var(--vt); background: var(--card); } .snowcard.ah { border-color: var(--ah); background: var(--card); } .snowcard.tg { border-color: var(--tg); background: var(--card); }
-  .snowcard h4 { margin: 0 0 8px; font-size: 18px; }
-  .bar { height: 10px; border-radius: 99px; background: var(--line); overflow: hidden; margin: 6px 0 4px; }
-  .bar i { display: block; height: 100%; }
-  .snowcard .big { font-size: 22px; font-weight: 700; }
-  .snowcard small { color: var(--muted); }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .stat { background:var(--card); border-radius:12px; padding:16px 18px; border-top:5px solid var(--vt); }
+  .stat b { display:block; font-size:26px; }
+  .stat small { color:var(--muted); }
 
-  /* Option cards */
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
-  .opt { background: var(--card); border-radius: 12px; padding: 18px; display: flex; flex-direction: column; border: 2px solid transparent; }
-  .opt.best { border-color: var(--pick); }
-  .opt > .tag { align-self: flex-start; }
-  .opt h3 { margin: 8px 0 2px; font-size: 19px; }
-  .opt .where { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
-  .opt ul { margin: 0 0 12px; padding-left: 18px; font-size: 15px; }
-  .opt .money { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line); padding-top: 10px; margin-top: auto; }
-  .opt .money b { font-size: 24px; }
-  .opt .money span { color: var(--muted); font-size: 13px; text-align: right; }
-  .opt a.link { margin-top: 10px; font-weight: 600; text-decoration: none; }
-  .ribbon { float: right; background: var(--pick); color: #fff; font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .opt { background:var(--card); border-radius:12px; padding:18px; display:flex; flex-direction:column; border:2px solid transparent; }
+  .opt.best { border-color:var(--ink); }
+  .opt > .tag { align-self:flex-start; }
+  .opt h3 { margin:8px 0 2px; font-size:19px; }
+  .opt .where { color:var(--muted); font-size:14px; margin-bottom:10px; }
+  .opt ul { margin:0 0 12px; padding-left:18px; font-size:15px; }
+  .opt .money { display:flex; justify-content:space-between; align-items:baseline; border-top:1px solid var(--line); padding-top:10px; margin-top:auto; }
+  .opt .money b { font-size:24px; }
+  .opt .money span { color:var(--muted); font-size:13px; text-align:right; }
+  .opt a.link { margin-top:10px; font-weight:600; text-decoration:none; }
+  .ribbon { float:right; background:var(--ink); color:#fff; font-size:12px; font-weight:700; padding:3px 8px; border-radius:6px; }
 
-  /* Table */
-  .tablewrap { overflow-x: auto; background: var(--card); border-radius: 12px; }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 640px; }
-  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { background: var(--ink); color: #fff; font-size: 13px; font-weight: 600; }
-  td.num, th.num { text-align: right; white-space: nowrap; }
-  tr:last-child td { border-bottom: 0; }
+  .tablewrap { overflow-x:auto; background:var(--card); border-radius:12px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--ink); color:#fff; font-size:13px; font-weight:600; }
+  td.num, th.num { text-align:right; white-space:nowrap; }
+  tr:last-child td { border-bottom:0; }
+  tr.total td { font-weight:700; background:#EEF2F6; }
 
-  .note { background: #FFF7E3; border-left: 5px solid var(--warn); padding: 14px 16px; border-radius: 8px; margin: 18px 0 0; }
-  footer { color: var(--muted); font-size: 14px; padding: 40px 0 60px; }
-  footer ul { padding-left: 18px; }
-
-  @media (max-width: 760px) {
-    .pick { grid-template-columns: 1fr; }
-    .price { text-align: left; }
-    .snow { grid-template-columns: 1fr; }
-  }
+  .checks { background:var(--card); border-radius:12px; padding:6px 18px; }
+  .checks li { margin:10px 0; }
+  .note { background:#FFF7E3; border-left:5px solid var(--warn); padding:14px 16px; border-radius:8px; margin:18px 0 0; }
+  footer { color:var(--muted); font-size:14px; padding:40px 0 60px; }
+  footer ul { padding-left:18px; }
+  @media (max-width:760px) { .pick { grid-template-columns:1fr; } .price { text-align:left; } .stats { grid-template-columns:1fr 1fr; } }
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <h1>Ski trip for 4: Val Thorens, Alpe d'Huez or Tignes?</h1>
-    <p>Monday 7 to Saturday 12 December 2026 · 5 nights · skiing Tuesday to Friday · driving from Barcelona</p>
+    <h1>Val Thorens ski trip for 4</h1>
+    <p>Monday 7 to Saturday 12 December 2026 · 5 nights · skiing Tuesday 8 to Friday 11 · driving from Barcelona</p>
   </div>
 </header>
 
@@ -93,128 +79,108 @@ sitemap: false
 
   <section class="pick" aria-label="Our pick">
     <div>
-      <span class="tag vt">Our pick · Val Thorens</span>
+      <span class="tag">Our pick · stay in Orelle</span>
       <h3>Orelle 3 Vallées, 2-bedroom apartment</h3>
-      <p>Pool, sauna and spa included, rated 8.6. Val Thorens has the most snow and the most runs open right now. A free shuttle and the Orelle gondola take you up to Val Thorens in about 15 minutes.</p>
+      <p>The cheapest good option by far, with a pool, sauna and spa in the residence. The Orelle gondola takes you up to Val Thorens in about 15 minutes.</p>
       <a class="btn" href="https://www.booking.com/hotel/fr/orelle-3-vallees-2-pieces-5-personnes.es.html?checkin=2026-12-07&amp;checkout=2026-12-12&amp;group_adults=4&amp;no_rooms=1&amp;group_children=0" target="_blank" rel="noopener">See it on Booking.com</a>
     </div>
-    <div class="price"><b>≈ €363</b><span>each, with ski pass<br>€397 lodging for all 4</span></div>
+    <div class="price"><b>≈ €364</b><span>each, with the 4-day pass<br>€1,455 for all 4</span></div>
   </section>
 
-  <h2>Snow today</h2>
-  <p class="lead">Val Thorens is the clear winner: three quarters of it is open. Alpe d'Huez only opened today, with 8% of its runs. Figures from Esquiades, 4 December.</p>
-  <div class="snow">
-    <div class="snowcard vt">
-      <h4>Val Thorens – Orelle</h4>
-      <div class="big">105 of 140 km open</div>
-      <div class="bar"><i style="width:75%;background:var(--vt)"></i></div>
-      <small>53 of 84 runs · 70–140 cm of snow · village at 2,300 m</small>
-    </div>
-    <div class="snowcard tg">
-      <h4>Tignes – Val d'Isère</h4>
-      <div class="big">Open since 21 Nov</div>
-      <div class="bar"><i style="width:26%;background:var(--tg)"></i></div>
-      <small>21 of 82 Tignes runs open on 30 Nov · 51–180 cm</small>
-    </div>
-    <div class="snowcard ah">
-      <h4>Alpe d'Huez</h4>
-      <div class="big">20 of 250 km open</div>
-      <div class="bar"><i style="width:8%;background:var(--ah)"></i></div>
-      <small>3 of 68 lifts · 62–150 cm · opened 4 December</small>
-    </div>
+  <h2>Val Thorens is in good shape</h2>
+  <p class="lead">Most of the area is already open, far more than in Alpe d'Huez. Figures from 4 December.</p>
+  <div class="stats">
+    <div class="stat"><b>27 of 29</b><small>lifts open</small></div>
+    <div class="stat"><b>63 of 87</b><small>runs open</small></div>
+    <div class="stat"><b>70–140 cm</b><small>snow depth</small></div>
+    <div class="stat"><b>2,300 m</b><small>village altitude</small></div>
   </div>
+  <p class="lead" style="margin-top:14px">No new snow is forecast for the next few days, but nights are cold (down to about −8 °C), which keeps the snow and helps the snow cannons.</p>
 
-  <h2>With a spa</h2>
-  <p class="lead">Prices are for the 5 nights for all 4 of us, lodging only, plus the most a 4-day ski pass would cost. Seen on 4 December; they can change.</p>
+  <h2>Where to stay</h2>
+  <p class="lead">Orelle is much cheaper but means a gondola ride each way. Staying in Val Thorens itself is ski-in, ski-out, but costs €120–320 more each. Prices are lodging for all 4, 5 nights, seen 4 December.</p>
   <div class="grid">
     <article class="opt best">
-      <div><span class="tag vt">Val Thorens</span><span class="ribbon">Best</span></div>
+      <div><span class="tag">Orelle</span><span class="ribbon">Best</span></div>
       <h3>Orelle 3 Vallées, 2 pièces</h3>
-      <div class="where">Orelle · Booking.com</div>
-      <ul><li>Indoor pool, sauna, spa (included)</li><li>2 bedrooms, 31 m² (small for four)</li><li>Rated 8.6 from 16 reviews</li></ul>
-      <div class="money"><b>€397</b><span>for 4<br>≈ €363 each with pass</span></div>
+      <div class="where">Orelle, 400 m from the lift · Booking.com</div>
+      <ul><li>Indoor pool, sauna, spa</li><li>2 bedrooms, 31 m² (tight for four)</li><li>Rated 8.6 from 16 reviews</li></ul>
+      <div class="money"><b>€397</b><span>for 4 · €99 each<br>≈ €364 each with pass</span></div>
       <a class="link" href="https://www.booking.com/hotel/fr/orelle-3-vallees-2-pieces-5-personnes.es.html?checkin=2026-12-07&amp;checkout=2026-12-12&amp;group_adults=4&amp;no_rooms=1&amp;group_children=0" target="_blank" rel="noopener">Open on Booking.com →</a>
     </article>
     <article class="opt">
-      <span class="tag ah">Alpe d'Huez</span>
-      <h3>Hotel &amp; Spa l'Eclose by Odalys</h3>
-      <div class="where">Alpe d'Huez village · Esquiades</div>
-      <ul><li>Spa and indoor pool</li><li>1-bedroom apartment for 4, 198 m from the lifts</li><li>Rated 8.7 from 492 reviews</li></ul>
-      <div class="money"><b>€624</b><span>for 4<br>≈ €399 each with pass</span></div>
-      <a class="link" href="https://www.esquiades.com/hoteles/129406_residence-apparthotel-prestige-odalys-leclose" target="_blank" rel="noopener">Open on Esquiades →</a>
+      <span class="tag">Orelle</span>
+      <h3>Rental Apt in Orelle 3 Valleys</h3>
+      <div class="where">Orelle · Booking.com</div>
+      <ul><li>1 bedroom, 30 m²</li><li>Rated 8.5 from 9 reviews</li></ul>
+      <div class="money"><b>€495</b><span>for 4 · €124 each<br>≈ €388 each with pass</span></div>
+      <a class="link" href="https://www.booking.com/hotel/fr/rental-apt-in-orelle-4-valleys.es.html?checkin=2026-12-07&amp;checkout=2026-12-12&amp;group_adults=4&amp;no_rooms=1&amp;group_children=0" target="_blank" rel="noopener">Open on Booking.com →</a>
     </article>
     <article class="opt">
-      <span class="tag vt">Val Thorens</span>
-      <h3>Hameau 1 103</h3>
-      <div class="where">Orelle, same residence · Booking.com</div>
+      <span class="tag">Orelle</span>
+      <h3>Hameau 1 103, Spa &amp; Piscine</h3>
+      <div class="where">Le Hameau residence · Booking.com</div>
       <ul><li>Spa and pool</li><li>1 bedroom, 25 m²</li><li>Rated 8.4 from 103 reviews</li></ul>
-      <div class="money"><b>€521</b><span>for 4<br>≈ €394 each with pass</span></div>
+      <div class="money"><b>€521</b><span>for 4 · €130 each<br>≈ €394 each with pass</span></div>
       <a class="link" href="https://www.booking.com/hotel/fr/hameau-1-103-spa-piscine-appartement-4-pers-orelle.es.html?checkin=2026-12-07&amp;checkout=2026-12-12&amp;group_adults=4&amp;no_rooms=1&amp;group_children=0" target="_blank" rel="noopener">Open on Booking.com →</a>
     </article>
     <article class="opt">
-      <span class="tag ah">Alpe d'Huez</span>
-      <h3>Les Ecrins d'Auris</h3>
-      <div class="where">Auris · Esquiades</div>
-      <ul><li>Indoor pool and sauna</li><li>1-bedroom apartment</li><li>Rated 8.4 from 442 reviews</li></ul>
-      <div class="money"><b>€652</b><span>for 4<br>≈ €406 each with pass</span></div>
-      <a class="link" href="https://www.esquiades.com/hoteles/120008_residence-vacanceole-alpauris" target="_blank" rel="noopener">Open on Esquiades →</a>
+      <span class="tag vill">Val Thorens village</span>
+      <h3>Résidence Le Dôme du Polset</h3>
+      <div class="where">Val Thorens · Esquiades</div>
+      <ul><li>1 bedroom, mountain-view balcony</li><li>New listing, no reviews yet</li></ul>
+      <div class="money"><b>€872</b><span>for 4 · €218 each<br>≈ €482 each with pass</span></div>
+      <a class="link" href="https://www.esquiades.com/hoteles/1301116_residence-le-dome-du-polset" target="_blank" rel="noopener">Open on Esquiades →</a>
     </article>
     <article class="opt">
-      <span class="tag ah">Alpe d'Huez</span>
-      <h3>Appart'Hôtel Prestige L'Eclose</h3>
-      <div class="where">Alpe d'Huez village · Esquiades</div>
-      <ul><li>Spa and pool</li><li>Rated 9.1 from 1,024 reviews</li></ul>
-      <div class="money"><b>€840</b><span>for 4<br>≈ €453 each with pass</span></div>
-      <a class="link" href="https://www.esquiades.com/hoteles/130359_hotel-prestige-odalys-l-eclose" target="_blank" rel="noopener">Open on Esquiades →</a>
+      <span class="tag vill">Val Thorens village</span>
+      <h3>Apartment Les Olympiades-1</h3>
+      <div class="where">Val Thorens · Booking.com (Interhome)</div>
+      <ul><li>2 bedrooms, 45 m², 250 m from the lift</li><li>Rated 7.6 from 6 reviews</li></ul>
+      <div class="money"><b>€1,100</b><span>for 4 · €275 each<br>≈ €539 each with pass</span></div>
+      <a class="link" href="https://www.booking.com/hotel/fr/apartment-olympiade-306-by-interhome.es.html?checkin=2026-12-07&amp;checkout=2026-12-12&amp;group_adults=4&amp;no_rooms=1&amp;group_children=0" target="_blank" rel="noopener">Open on Booking.com →</a>
     </article>
     <article class="opt">
-      <span class="tag tg">Tignes – Val d'Isère</span>
-      <h3>Ski-in Ski-out Cozy Cabin</h3>
-      <div class="where">Val d'Isère · Esquiades</div>
-      <ul><li>Pool</li><li>2 bedrooms</li><li>Rated 9.0 from 7 reviews</li></ul>
-      <div class="money"><b>€1,180</b><span>for 4<br>≈ €563 each with pass</span></div>
-      <a class="link" href="https://www.esquiades.com/hoteles/1306124_ski-in-ski-out-cozy-cabin-1-min-lift-5-min-village-center-perfect-val-disere-bas" target="_blank" rel="noopener">Open on Esquiades →</a>
+      <span class="tag vill">Val Thorens village</span>
+      <h3>Les Appartements de Maé</h3>
+      <div class="where">Val Thorens · Booking.com</div>
+      <ul><li>2 bedrooms, 44 m²</li><li>Rated 8.9 from 40 reviews</li></ul>
+      <div class="money"><b>€1,670</b><span>for 4 · €418 each<br>≈ €682 each with pass</span></div>
+      <a class="link" href="https://www.booking.com/hotel/fr/les-appartements-de-mae-val-thorens.es.html?checkin=2026-12-07&amp;checkout=2026-12-12&amp;group_adults=4&amp;no_rooms=1&amp;group_children=0" target="_blank" rel="noopener">Open on Booking.com →</a>
     </article>
   </div>
 
-  <h2>Without a spa</h2>
-  <p class="lead">Cheaper, but Alpe d'Huez's low snow cover makes the Saphir less of a bargain than it looks.</p>
+  <h2>What it costs with the pick</h2>
+  <p class="lead">Lodging plus the official 4-day pass, before fuel, tolls and food.</p>
   <div class="tablewrap">
     <table>
-      <thead><tr><th>Resort</th><th>Stay</th><th>Rooms, rating</th><th class="num">Lodging for 4</th><th class="num">Total each with pass</th></tr></thead>
+      <thead><tr><th>Item</th><th class="num">Each</th><th class="num">For 4</th></tr></thead>
       <tbody>
-        <tr><td><span class="tag ah">Alpe d'Huez</span></td><td><a href="https://www.esquiades.com/hoteles/765389_terresens-le-saphir" target="_blank" rel="noopener">Terrésens Le Saphir</a>, Vaujany</td><td>2 bedrooms, 60 m², 9.1 from 78 reviews</td><td class="num">€494</td><td class="num">≈ €367</td></tr>
-        <tr><td><span class="tag ah">Alpe d'Huez</span></td><td><a href="https://www.esquiades.com/hoteles/21600_residence-pierre-vacances-les-bergers-1" target="_blank" rel="noopener">P&amp;V Résidence Les Bergers</a></td><td>Studio, 8.4 from 522 reviews</td><td class="num">€528</td><td class="num">≈ €375</td></tr>
-        <tr><td><span class="tag tg">Tignes – Val d'Isère</span></td><td><a href="https://www.esquiades.com/hoteles/196_residence-pierre-vacances-la-daille" target="_blank" rel="noopener">P&amp;V La Daille</a>, Val d'Isère</td><td>1 bedroom, 8.3 from 254 reviews</td><td class="num">€788</td><td class="num">≈ €465</td></tr>
-        <tr><td><span class="tag tg">Tignes – Val d'Isère</span></td><td><a href="https://www.esquiades.com/hoteles/888_village-montana-tignes" target="_blank" rel="noopener">Village Montana</a>, Tignes</td><td>2 bedrooms, 8.1 from 531 reviews</td><td class="num">€800</td><td class="num">≈ €468</td></tr>
-        <tr><td><span class="tag vt">Val Thorens</span></td><td><a href="https://www.esquiades.com/hoteles/1301116_residence-le-dome-du-polset" target="_blank" rel="noopener">Résidence Le Dôme du Polset</a></td><td>1 bedroom, no reviews yet</td><td class="num">€872</td><td class="num">≈ €482</td></tr>
+        <tr><td>Orelle 3 Vallées apartment, 5 nights</td><td class="num">€99</td><td class="num">€397</td></tr>
+        <tr><td>4-day Val Thorens – Orelle pass, Tue 8 to Fri 11 (<a href="https://ski.valthorens.com/en/find-your-lift-pass/" target="_blank" rel="noopener">official price</a>)</td><td class="num">€264.40</td><td class="num">€1,057.60</td></tr>
+        <tr class="total"><td>Total</td><td class="num">≈ €364</td><td class="num">€1,454.60</td></tr>
       </tbody>
     </table>
   </div>
+  <p class="lead" style="margin-top:12px">Want to ski Méribel and Courchevel too? The 4-day 3 Vallées pass is €302.80 each, €38.40 more.</p>
 
-  <h2>Ski passes</h2>
-  <p class="lead">Buy the 4-day pass (Tuesday 8 to Friday 11) from the resort. Esquiades no longer bundles it for these dates.</p>
-  <div class="tablewrap">
-    <table>
-      <thead><tr><th>Resort</th><th class="num">4-day adult pass</th><th>Basis</th><th>Buy from</th></tr></thead>
-      <tbody>
-        <tr><td><span class="tag vt">Val Thorens – Orelle</span></td><td class="num">≈ €264</td><td>4 × €66.10 early-season day price</td><td><a href="https://ski.valthorens.com/" target="_blank" rel="noopener">ski.valthorens.com</a></td></tr>
-        <tr><td><span class="tag ah">Alpe d'Huez</span></td><td class="num">up to €243</td><td>2026–27 full-season price; early December is cheaper</td><td><a href="https://skipass.alpedhuez.com/" target="_blank" rel="noopener">skipass.alpedhuez.com</a></td></tr>
-        <tr><td><span class="tag tg">Tignes – Val d'Isère</span></td><td class="num">up to €268</td><td>4 × €67 day price until 11 December</td><td>Resort ski pass office</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="note"><strong>Before booking Orelle:</strong>&nbsp;check that the Orelle gondola up to Val Thorens is running on 7 December.</div>
+  <h2>Before booking</h2>
+  <ul class="checks">
+    <li><strong>Ask the host if the spa is open from 7 December.</strong> Some Le Hameau listings say the wellness area is only open in high season.</li>
+    <li><strong>Getting to the gondola:</strong> the free shuttle only starts on 19 December. The apartments are 400 m to 1 km from the gondola, so walk or drive to the gondola car park.</li>
+    <li><strong>Gondola hours:</strong> the Orelle gondola runs 9:00–16:30. Be back at the top before the last ride down.</li>
+    <li><strong>Small apartment:</strong> 31 m² for four is cosy. The second Orelle option is about €25 more each but has only one bedroom.</li>
+  </ul>
+  <div class="note"><strong>Why not Alpe d'Huez or Tignes?</strong> Alpe d'Huez opens on 5 December with only 4 lifts and 16 runs, and all its links to Vaujany, Auris and Oz are closed. Tignes – Val d'Isère costs about €100 more each for similar stays.</div>
 
   <footer>
-    <p>Nothing is booked yet. Lodging prices: Esquiades.com and Booking.com, 4 adults, 7–12 December 2026, seen 4 December 2026. Esquiades links open the hotel page; set the dates and 4 adults there if they don't carry over.</p>
+    <p>Nothing is booked yet. Prices: Booking.com and Esquiades.com for 4 adults, 7–12 December 2026, and ski.valthorens.com for the pass, all seen 4 December 2026. Prices can change.</p>
     <ul>
+      <li><a href="https://www.les3vallees.com/en/live/lifts-and-trails-opening/orelle" target="_blank" rel="noopener">Orelle and Val Thorens live lifts and runs (les3vallees.com)</a></li>
       <li><a href="https://www.esquiades.com/pistas/val-thorens/estado-pistas/" target="_blank" rel="noopener">Val Thorens snow report (Esquiades)</a></li>
-      <li><a href="https://www.esquiades.com/pistas/alpe-dhuez/estado-pistas/" target="_blank" rel="noopener">Alpe d'Huez snow report (Esquiades)</a></li>
-      <li><a href="https://www.esquiades.com/pistas/tignes/estado-pistas/" target="_blank" rel="noopener">Tignes snow report (Esquiades)</a></li>
-      <li><a href="https://guide-ski.fr/forfait-alpe-d-huez-prix/" target="_blank" rel="noopener">Alpe d'Huez pass prices 2026–27 (guide-ski.fr)</a></li>
-      <li><a href="https://guide-ski.fr/?p=626" target="_blank" rel="noopener">Val Thorens pass prices 2026–27 (guide-ski.fr)</a></li>
-      <li><a href="https://guide-ski.fr/stations-de-ski-france/tignes-station-ski-guide/" target="_blank" rel="noopener">Tignes pass prices 2026–27 (guide-ski.fr)</a></li>
+      <li><a href="https://ski.valthorens.com/en/find-your-lift-pass/" target="_blank" rel="noopener">Val Thorens lift pass prices (official)</a></li>
+      <li><a href="https://www.orelle.net/fiche/pratique/skibus/4842215" target="_blank" rel="noopener">Orelle free shuttle dates (orelle.net)</a></li>
+      <li><a href="https://live.aten-altitude.com/alpehuez/" target="_blank" rel="noopener">Alpe d'Huez live lifts and runs (official)</a></li>
     </ul>
   </footer>
 </main>
